@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Paróquia Santo Antônio de Lisboa</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f0e6;
+      color: #3e2c23;
+      margin: 0;
+    }
+
+    header {
+      background-color: #5a3e2b;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+
+    .logo-esquerda {
+      position: absolute;
+      top: 10px;
+      left: 15px;
+      width: 60px;
+    }
+
+    .logo-direita {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      width: 60px;
+    }
+
+    section {
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    ul {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    table {
+      width: 90%;
+      margin: auto;
+      border-collapse: collapse;
+    }
+
+    th {
+      background-color: #5a3e2b;
+      color: white;
+    }
+
+    td, th {
+      border: 1px solid #3e2c23;
+      padding: 10px;
+      text-align: center;
+    }
+
+    tr:nth-child(even) {
+      background-color: #e6d5c3;
+    }
+
+    .maps {
+      text-align: center;
+    }
+
+    .maps a {
+      display: inline-block;
+      margin: 8px;
+      padding: 10px 15px;
+      background-color: #5a3e2b;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+    }
+
+    .maps a:hover {
+      background-color: #3e2c23;
+    }
+
+    .info-box {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #e6d5c3;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    .card h3 {
+      background-color: #5a3e2b;
+      color: white;
+      padding: 8px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      width: 300px;
+      border-radius: 10px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+    <img src="img/logo1.png" alt="Logo da Paróquia" class="logo-esquerda">
+    <img src="img/logo2.png" alt="Logo da Arquidiocese" class="logo-direita">
+
+    <h1>Paróquia Santo Antônio de Lisboa</h1>
+    <h2>Tibau do Sul - RN</h2>
+  </header>
+
+  <section>
+    <p>
+      A Paróquia Santo Antônio de Lisboa é composta por diversas comunidades,
+      cada uma com sua devoção e história.
+    </p>
+  </section>
+
+  <section>
+    <h2>Comunidades</h2>
+    <ul>
+      <li>Piau - Nossa Senhora das Dores</li>
+      <li>Bela Vista - Nossa Senhora Aparecida</li>
+      <li>Cabeceiras - São Francisco de Assis</li>
+      <li>Pernambuquinho - São José (em construção)</li>
+      <li>Matriz - Santo Antônio de Lisboa</li>
+      <li>Pipa - São Sebastião</li>
+      <li>Sibaúma - São Francisco de Assis</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Horários das Missas</h2>
+
+    <table>
+      <tr>
+        <th>Comunidade</th>
+        <th>Dia</th>
+        <th>Horário</th>
+        <th>Observação</th>
+      </tr>
+
+      <tr><td>Piau</td><td>Sábado</td><td>18h</td><td>-</td></tr>
+      <tr><td>Bela Vista</td><td>Sábado</td><td>19h30</td><td>-</td></tr>
+      <tr><td>Cabeceiras</td><td>Sábado</td><td>17h</td><td>-</td></tr>
+      <tr><td>Pernambuquinho</td><td>-</td><td>-</td><td>Em construção</td></tr>
+      <tr><td>Matriz</td><td>Quarta e Domingo</td><td>19h30 | 11h e 19h30</td><td>Principal</td></tr>
+      <tr><td>Pipa</td><td>Quinta e Domingo</td><td>19h30 | 17h30</td><td>-</td></tr>
+      <tr><td>Sibaúma</td><td>Domingo</td><td>08h30</td><td>-</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Missas Especiais</h2>
+    <ul>
+      <li>Última sexta: Cura e libertação - 19h</li>
+      <li>Primeira sexta: Sagrado Coração - 19h30</li>
+    </ul>
+  </section>
+
+  <section class="maps">
+    <h2>Localização</h2>
+    <a href="https://maps.app.goo.gl/sui4PrMKd6AS91UQ7" target="_blank">Piau</a>
+    <a href="https://maps.app.goo.gl/oGrgiEnG5FXCvP2c7" target="_blank">Bela Vista</a>
+    <a href="https://maps.app.goo.gl/SSekqkmCbrwA3sgTA" target="_blank">Cabeceiras</a>
+    <a href="https://maps.app.goo.gl/hnv4PsAkGJUmTyVa8" target="_blank">Matriz</a>
+    <a href="https://maps.app.goo.gl/3MKfdTYSsqQqphLt6" target="_blank">Pipa</a>
+    <a href="https://maps.app.goo.gl/gJvBwoXmjAKh9NH5A" target="_blank">Sibaúma</a>
+  </section>
+
+  <!-- NOVA SEÇÃO DOS PÁROCOS -->
+  <section>
+    <h2>Párocos da Paróquia</h2>
+
+    <div class="card" style="max-width:600px; margin:auto;">
+
+      <ul style="list-style:none; padding:0; text-align:center;">
+
+        <li style="margin-bottom:30px;">
+          <strong>1º Pe. Luís Paulo da Silva</strong><br>
+          <span>2016 - 2017</span><br>
+          <img src="img/pe.luis.webp" alt="Foto do Pe. Luís Paulo" style="width:150px;">
+        </li>
+
+        <li style="margin-bottom:30px;">
+          <strong>2º Pe. Antonio Luciano de Freitas</strong><br>
+          <span>2017 - 2025</span><br>
+          <img src="img/pe.luciano.webp" alt="Foto do Pe. Luciano" style="width:150px;">
+        </li>
+
+        <li style="margin-bottom:30px;">
+          <strong>3º Pe. Francisco Ney Lopes</strong><br>
+          <span><strong>2025 - atual</strong></span><br>
+          <img src="img/pe.ney.jpeg" alt="Foto do Pe. Ney" style="width:150px;">
+        </li>
+
+      </ul>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Secretaria Paroquial</h2>
+
+    <div class="info-box">
+      <div class="card">
+        <h3>Localização</h3>
+        <p>Arquidiocese de Natal<br>Região Episcopal Sul<br>XIII zonal</p>
+      </div>
+
+      <div class="card">
+        <h3>Endereço</h3>
+        <p>Rua Dr. Hélio Galvão, 100<br>Centro - Tibau do Sul/RN<br>CEP: 59178-000</p>
+      </div>
+
+      <div class="card">
+        <h3>Funcionamento</h3>
+        <p>Seg a Sex: 13h30 - 17h30<br>Sábado: 08h - 12h</p>
+      </div>
+
+      <div class="card">
+        <h3>Dízimos / Doações</h3>
+        <p>Pix (CNPJ): 08.026.122.0097-00<br>Banco: Sicoob / Banco do Brasil<br>Email: paroquiadetibaudosul@gmail.com</p>
+      </div>
+
+      <div class="card">
+        <h3>Administração</h3>
+        <p>Pároco: Pe. Francisco Ney Lopes<br>Secretária: Marinalva Lima</p>
+      </div>
+
+      <div class="card">
+        <h3>Contato</h3>
+        <p>WhatsApp: (84) 99827-1666<br>Instagram: @paroquiadetibaudosul<br>Email: paroquiadetibaudosul@gmail.com</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
